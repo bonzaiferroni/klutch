@@ -10,7 +10,7 @@ import org.jetbrains.exposed.v1.json.jsonb
 
 object UrlColumnType : ColumnType<Url>() {
     override fun sqlType(): String = "TEXT"
-    override fun valueFromDB(value: Any): Url = Url(value as String)
+    override fun valueFromDB(value: Any): Url = value as? Url ?: Url(value as String)
     override fun notNullValueToDB(value: Url): Any = value.value
 }
 
