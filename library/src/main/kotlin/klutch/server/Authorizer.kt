@@ -197,7 +197,7 @@ class Authorizer(
     private suspend fun getUsernameProblem(username: Username): Problem? {
         val outcome = username.toValidOutcome()
         if (outcome is Problem) return outcome
-        if (service.checkUsernameExists(username)) return Problem("Username already exists.")
+        if (service.checkUsernameExists(username)) return Problem("That username is unavailable.")
         return null
     }
 
