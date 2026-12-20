@@ -86,6 +86,12 @@ class Authorizer(
         givenPassword: Password,
         isTemp: Boolean,
     ): Outcome<Session> {
+        // an agent signs in only with the key its human gives it
+        if (claimedUser.accountType == AccountType.Agent) {
+            dummyVerify(givenPassword)
+            return AuthProblem.InvalidPassword
+        }
+
         val userPassword = claimedUser.passwordHash ?: run {
             dummyVerify(givenPassword)
             if (claimedUser.disabledPasswordHash != null) {
