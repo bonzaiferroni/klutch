@@ -30,7 +30,6 @@ interface SessionService {
     suspend fun checkUsernameExists(username: Username): Boolean
     suspend fun checkGuest(token: Token): Username?
 
-    suspend fun generateUsername(): Username
     suspend fun readSessionIdentity(token: Token): SessionIdentity?
     suspend fun extendSession(session: Session): Session
     suspend fun refreshActivity(callerId: CallerId)
