@@ -1,0 +1,15 @@
+{
+  "at": [30, 25],
+  "regions": {
+    "klutch.clients": {"at": [5.7, 2.6], "size": 1.3, "terrain": "harbor", "lore": "Two old envoys."},
+    "klutch.db": {"at": [0, 0], "size": 2.2, "terrain": "mountain", "lore": "The rock the vaults were cut from."},
+    "klutch.db.model": {"at": [5.7, 0.0], "size": 1.3, "terrain": "dungeon", "lore": "A side chamber."},
+    "klutch.db.services": {"at": [3.3, 1.7], "size": 1.3, "terrain": "dungeon", "lore": "Old keepers with old keys."},
+    "klutch.db.tables": {"at": [3.3, -0.9], "size": 1.3, "terrain": "dungeon", "lore": "Vaults from before the fortress."},
+    "klutch.environment": {"at": [-3.4, 0.6], "size": 1.3, "terrain": "plains", "lore": "One post, where the weather is read."},
+    "klutch.gemini": {"at": [-1.8, 3.2], "size": 1.5, "terrain": "tower", "lore": "An oracle of twin voices."},
+    "klutch.server": {"at": [3.8, 4.3], "size": 1.3, "terrain": "town", "lore": "A garrison town, built to be copied."},
+    "klutch.utils": {"at": [1.2, 3.4], "size": 1.4, "terrain": "workshop", "lore": "Spare parts."},
+    "klutch.web": {"at": [1.8, 6.0], "size": 1.3, "terrain": "harbor", "lore": "A small pier facing the web."}
+  }
+}
